@@ -1,7 +1,7 @@
-{% set python_min = '3.11' %}
+{% set python_min = '3.12' %}
 {% set python_max = '3.14' %}
 {% set name = "mosdef-gomc" %}
-{% set version = "1.6.1" %}
+{% set version = "1.7.0" %}
 {% set build_number = "0" %}
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/GOMC-WSU/MoSDeF-GOMC/archive/{{ version }}.tar.gz
-  sha256: b79f1ec218a6fe7f0f9902eda7380f8e831f88ca1417f1d1db386695029b4c21
+  sha256: 123b0cf46a95dd6fc30ebf1d7f298ffeda64a5b2b2f5275f3f2dc262017a81c9
 
 build:
   noarch: python
